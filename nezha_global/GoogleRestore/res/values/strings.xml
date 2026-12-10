@@ -36,6 +36,11 @@
     <string name="android_messages_summary_recover_title">To recover your messages</string>
     <string name="android_messages_summary_title">Some messages couldn’t be copied</string>
     <string name="androidx_startup">androidx.startup</string>
+    <string name="app_data_failure_summary_description">"This may be because:
+ "<li>You need to update the app on your other device</li>"
+ "<li>The transfer process was interrupted</li>"
+ "</string>
+    <string name="app_data_failure_summary_title">Some app data couldn’t be copied</string>
     <string name="app_has_in_app_purchases">In-app purchases</string>
     <string name="app_has_permissions">Permissions: %s</string>
     <string name="app_has_runtime_permissions">App will ask for permissions</string>
@@ -179,7 +184,6 @@ Some apps may not require you to accept permissions. When you use one of these a
 Alternatively, you can copy the data you need now, like contacts or settings, then copy the rest of your data later."</string>
     <string name="copy_later_title_before_transfer">Copy data later?</string>
     <string name="copy_without_cable_button">Copy without cable</string>
-    <string name="d2d_app_picker_description_no_apps">We couldn’t find any apps</string>
     <string name="d2d_app_picker_title">Apps</string>
     <string name="data_copied_fragment_description_cancel">You chose to stop copying, so only some data has been copied to your new device.</string>
     <string name="data_copied_fragment_description_cancel_no_data">You chose to stop copying, so nothing has been copied to your new device.</string>
@@ -216,7 +220,7 @@ To copy data from another device, you’ll need to erase all device data (factor
     <string name="device_not_supported_fragment_retry_description">Make sure your other device is unlocked, then disconnect and reconnect the cable</string>
     <string name="device_not_supported_fragment_something_went_wrong_title">Something went wrong</string>
     <string name="device_not_supported_ios_supervised_description">Since your iPhone® is supervised, you’ll have to choose another way to copy data</string>
-    <string name="device_picker_empty">No backups linked to %1$s.</string>
+    <string name="device_picker_empty">No backups linked to %1$s</string>
     <string name="device_picker_empty_title">No backups found</string>
     <string name="device_picker_item">%1$s backup</string>
     <string name="device_picker_summary">Choose a backup</string>
@@ -549,12 +553,14 @@ If you don’t allow this permission, none of your data will be copied to your n
     <string name="mtrl_switch_thumb_path_unchecked">M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16</string>
     <string name="mtrl_switch_track_decoration_path">M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16</string>
     <string name="mtrl_switch_track_path">M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16</string>
+    <string name="no_apps_found_to_copy">No apps found to copy</string>
     <string name="non_gms_restore_app_picker_description">We found %1$d apps. Only free apps can be installed during setup. By installing these apps, you agree to their permissions.</string>
     <string name="non_gms_restore_app_picker_title">Choose your apps</string>
     <string name="oem_use_old_device_description">You need an Android device, iPhone®, or iPad®</string>
     <string name="orchestrator_group_restore_description_express_mode_delight_version">Apps, photos, videos, messages, settings, and more will continue to copy while you set up your device</string>
     <string name="orchestrator_group_restore_header_express_mode_delight_version">Data is copying while you set up</string>
     <string name="os_migration_app_picker_description_subheading">Calendars, notes, passwords, and passkeys on your iPhone or iPad will be added to your account</string>
+    <string name="os_migration_app_picker_description_subheading_without_notes">Calendars, passwords, and passkeys on your iPhone or iPad will be added to your account</string>
     <string name="os_migration_app_picker_title">Add data &amp; apps to your Google Account</string>
     <string name="os_migration_restore_choice_apps_description">Only free apps that are available on Google Play can be copied. Hidden or locked apps can be copied, but you’ll need to hide or lock them again after setup.</string>
     <string name="os_migration_restore_choice_common_alarms_description">Alarms can be copied.</string>
@@ -574,6 +580,9 @@ If you don’t allow this permission, none of your data will be copied to your n
     <string name="os_migration_review_later_dialog_description">"To copy your data after setup, go to Settings.
 
 If you copy calendars, notes, passwords, passkeys, and apps later, you’ll still need to add them to your Google Account."</string>
+    <string name="os_migration_review_later_dialog_description_without_notes">"To copy your data after setup, go to Settings.
+
+If you copy calendars, passwords, passkeys, and apps later, you’ll still need to add them to your Google Account."</string>
     <string name="os_migration_review_later_dialog_title">Add data &amp; apps later?</string>
     <string name="os_migration_waiting_for_apps_description">This will take a few moments</string>
     <string name="os_migration_waiting_for_apps_title">Checking for apps…</string>
@@ -639,6 +648,8 @@ This will not delete any photos &amp; videos that are currently backed up to Goo
     <string name="restore_backup_optin_general_item_flavor_device_data_summary">Contacts, call history, device settings, apps &amp; app data, SMS &amp; MMS messages, and SIMs</string>
     <string name="restore_backup_optin_general_item_flavor_device_data_summary_apps">Apps &amp; app data</string>
     <string name="restore_backup_optin_general_item_flavor_device_data_summary_sms_mms">SMS &amp; MMS messages</string>
+    <string name="restore_backup_optin_general_item_flavor_documents_backup_summary">Back up documents to Google Drive so you can view them anywhere</string>
+    <string name="restore_backup_optin_general_item_flavor_documents_backup_summary_unicorn">Back up your child’s documents to Google Drive so they can view them anywhere</string>
     <string name="restore_backup_optin_general_item_flavor_photos_info_check_app">To check backup status, open the Google Photos app</string>
     <string name="restore_backup_optin_general_item_flavor_photos_summary">Automatically back up to Google Photos so you can view, share, and search</string>
     <string name="restore_backup_optin_general_item_flavor_photos_summary_unicorn">Automatically back up to Google Photos so your child can view, share, and search</string>
@@ -890,71 +901,13 @@ Your Android backup includes apps, contacts, call history, messages and device s
     <string name="restore_multi_card_title_usb_disconnected">Copying using Wi-Fi</string>
     <string name="restore_multi_card_title_usb_suggestion">Want to speed things up?</string>
     <string name="restore_onboarding_ace_bullet">•</string>
-    <string name="restore_onboarding_ace_personal_intelligence_additional_body">Connecting these Google apps helps you supercharge Personal Intelligence in Gemini with new, more personalized experiences</string>
-    <string name="restore_onboarding_ace_personal_intelligence_app_photos">Google Photos</string>
-    <string name="restore_onboarding_ace_personal_intelligence_app_youtube">YouTube</string>
-    <string name="restore_onboarding_ace_personal_intelligence_button_choose_apps">Choose apps</string>
-    <string name="restore_onboarding_ace_personal_intelligence_button_connect_all">Connect all</string>
-    <string name="restore_onboarding_ace_personal_intelligence_button_dont_connect">Don’t connect</string>
-    <string name="restore_onboarding_ace_personal_intelligence_card_header">Connected Apps</string>
-    <string name="restore_onboarding_ace_personal_intelligence_choose_apps_button_confirm">Confirm</string>
-    <string name="restore_onboarding_ace_personal_intelligence_choose_apps_footer_hint">You can change your choices anytime in your Gemini settings</string>
-    <string name="restore_onboarding_ace_personal_intelligence_choose_apps_header">Choose apps to connect to Gemini</string>
-    <string name="restore_onboarding_ace_personal_intelligence_contacts_subtitle">Includes Google Contacts and contact info from your signed-in devices</string>
-    <string name="restore_onboarding_ace_personal_intelligence_contacts_title">Contacts</string>
-    <string name="restore_onboarding_ace_personal_intelligence_control_description">You can change these choices in your Gemini settings and &lt;a href=%1$s>manage and delete your Gemini Apps activity&lt;/a> anytime.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_control_title">You’re in control</string>
-    <string name="restore_onboarding_ace_personal_intelligence_description">Make Gemini uniquely yours by connecting more of your Google apps, all while safeguarding your info. You’re in control and can change this anytime.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_disconnect_disclaimer">If you connected Google Photos or Google Workspace before, they’ve been disconnected. You can reconnect them here or in settings.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_disconnect_disclaimer_no_photos">If you connected Google Workspace before, it will be disconnected. You can reconnect it here or in settings.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_header">Supercharge Gemini with Personal Intelligence</string>
-    <string name="restore_onboarding_ace_personal_intelligence_learn_more">&lt;a href=%1$s>Learn more about these Connected Apps&lt;/a></string>
-    <string name="restore_onboarding_ace_personal_intelligence_search_services_subtitle">Includes services like Search, Shopping, News, Maps, and Google Flights and Hotels</string>
-    <string name="restore_onboarding_ace_personal_intelligence_search_services_title">Google Search services</string>
-    <string name="restore_onboarding_ace_personal_intelligence_things_to_know_paragraph_1">Data shared between Gemini and Connected Apps includes things like your saved data from Search services and YouTube, emails, files, events, photos, videos, and &lt;a href=%1$s>location info&lt;/a> (from your IP address, device, and content), as well as insights drawn from them. Data shared may relate to topics you find sensitive.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_things_to_know_paragraph_1_no_photos">Data shared between Gemini and Connected Apps includes things like your saved data from Search services and YouTube, emails, files, events, and &lt;a href=%1$s>location info&lt;/a> (from your IP address, device, and content), as well as insights drawn from them. Data shared may relate to topics you find sensitive.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_things_to_know_paragraph_2">Data from Connected Apps is used and human reviewed per the &lt;a href=%1$s>Gemini Apps Privacy Notice&lt;/a>. Data Gemini shares with other Google services is used per the &lt;a href=%2$s>Google Privacy Policy&lt;/a>, including for product improvement.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_things_to_know_paragraph_3">Your choices here don’t change other personalization settings, whether other services exchange data, whether Connected Apps use data to improve their own services, and Gemini’s use of public data.</string>
-    <string name="restore_onboarding_ace_personal_intelligence_things_to_know_title">Things to know</string>
-    <string name="restore_onboarding_ace_personal_intelligence_usage_bullet_1">Personalize your Gemini experience with insights about you, your relationships, and people in your world</string>
-    <string name="restore_onboarding_ace_personal_intelligence_usage_bullet_2">Do things for you, like make recommendations based on your preferences, or create a tailored itinerary</string>
-    <string name="restore_onboarding_ace_personal_intelligence_usage_bullet_3">Improve Google services, including training generative AI models for everyone</string>
-    <string name="restore_onboarding_ace_personal_intelligence_usage_subheading">Your data from Connected Apps and your Google Account is used to:</string>
-    <string name="restore_onboarding_ace_personal_intelligence_workspace_apps_label">Google Workspace</string>
-    <string name="restore_onboarding_ace_personal_intelligence_workspace_apps_subtitle">Includes services like Gmail, Calendar, and Drive</string>
-    <string name="restore_onboarding_ace_proactive_assistance_additional_body">Along with the data you’ve allowed for Personal Intelligence, the data you allow for Proactive Assistance is used to show you suggestions and info. &lt;a href=%1$s>Learn more about Proactive Assistance&lt;/a></string>
-    <string name="restore_onboarding_ace_proactive_assistance_button_no_thanks">No thanks</string>
-    <string name="restore_onboarding_ace_proactive_assistance_button_turn_on">Turn on</string>
-    <string name="restore_onboarding_ace_proactive_assistance_description">With Proactive Assistance, Gemini can show you just what you need, right when you need it.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_header">Gemini can help with what’s on your screen</string>
-    <string name="restore_onboarding_ace_proactive_assistance_learn_data_protection">&lt;a href=%1$s>Learn what data’s used and how it’s protected&lt;/a></string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_files_description">Info like important PDFs, recent screenshots, and images</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_files_title">Files</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_messages_description">Info from your messages, like upcoming events, important dates, and locations</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_messages_title">Messages</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_screenshots_description">Info from your screenshots</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_screenshots_title">Pixel Screenshots</string>
-    <string name="restore_onboarding_ace_proactive_assistance_more_sources_title">More data sources Proactive Assistance can use</string>
-    <string name="restore_onboarding_ace_proactive_assistance_promo_anticipates_need_subtitle">Get time-saving suggestions at the right moment, like a restaurant suggestion in your text with a friend.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_promo_anticipates_need_title">Anticipates what you need</string>
-    <string name="restore_onboarding_ace_proactive_assistance_promo_understands_screen_subtitle">Proactive Assistance uses what’s on your screen, your notifications, and info from apps you choose so Gemini can show you suggestions.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_promo_understands_screen_title">Understands your screen</string>
-    <string name="restore_onboarding_ace_proactive_assistance_things_to_know_bullet_1">You can change your Proactive Assistance choices anytime in the Gemini app settings on this device.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_things_to_know_bullet_2">When Proactive Assistance is on for this device, you may get suggestions on your companion devices, like on your watch. Make changes in each companion device’s settings.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_things_to_know_bullet_3">Magic Cue is now powered by Proactive Assistance and Personal Intelligence. This new experience replaces the original Magic Cue experience.</string>
-    <string name="restore_onboarding_ace_proactive_assistance_things_to_know_title">Things to know</string>
-    <string name="restore_onboarding_ace_proactive_assistance_uses_connected_apps_title">Your connected Personal Intelligence apps</string>
-    <string name="restore_onboarding_ace_proactive_assistance_uses_location_title">Location</string>
-    <string name="restore_onboarding_ace_proactive_assistance_uses_notifications_title">Notifications</string>
-    <string name="restore_onboarding_ace_proactive_assistance_uses_screen_content_description">What’s on your screen</string>
-    <string name="restore_onboarding_ace_proactive_assistance_uses_screen_content_title">Screen content</string>
-    <string name="restore_onboarding_ace_proactive_assistance_what_it_uses_title">What Proactive Assistance uses</string>
+    <string name="restore_onboarding_ace_checking_title">Checking…</string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_description">Search, save, and organize info, get things done, and kickstart creativity</string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_description">Easily get things done and kickstart your creativity</string>
-    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_circle_to_search_summary">Search anything on your screen by pressing &lt;img src=gs_google_vd_theme_24 alt=Google key icon> + &lt;bg>Space&lt;/bg></string>
+    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_circle_to_search_summary">Search anything on your screen by pressing &lt;img src=gs_google_vd_theme_24 alt=Google key icon> + &lt;bg>A&lt;/bg></string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_circle_to_search_title">Circle to Search</string>
-    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_notebooklm_summary">Upload PDFs, websites, and more to get insightful summaries from your AI-powered research partner</string>
-    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_notebooklm_title">NotebookLM</string>
+    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_gemini_notebook_summary">Upload PDFs, websites, and more to get insightful summaries from your AI-powered research partner</string>
+    <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_gemini_notebook_title">Gemini Notebook</string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_quick_insert_summary">Easily add and create content by pressing &lt;img src=gs_add_diamond_vd_theme_24 alt=Quick Insert key icon></string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_promo_card_quick_insert_title">Quick Insert</string>
     <string name="restore_onboarding_bestofgoogleai_fragment_best_of_google_ai_desktop_title">Use Google AI to be more productive and creative</string>
@@ -976,9 +929,7 @@ Your Android backup includes apps, contacts, call history, messages and device s
     <string name="restore_onboarding_category_creativity">Creativity</string>
     <string name="restore_onboarding_category_entertainment">Entertainment</string>
     <string name="restore_onboarding_category_gaming">Gaming</string>
-    <string name="restore_onboarding_category_learning">Learning</string>
     <string name="restore_onboarding_category_productivity">Productivity</string>
-    <string name="restore_onboarding_category_small_business">Small business</string>
     <string name="restore_onboarding_personalization_fragment_recommended_apps_description">Selected apps will be installed after setup</string>
     <string name="restore_onboarding_personalization_fragment_recommended_apps_primary_button_label">Install</string>
     <string name="restore_onboarding_personalization_fragment_recommended_apps_title">Top apps for your device</string>
@@ -1016,8 +967,8 @@ Your Android backup includes apps, contacts, call history, messages and device s
     <string name="restore_onboarding_setupcompanion_datasummary_common_start">Start</string>
     <string name="restore_onboarding_setupcompanion_datasummary_fragment_data_copied_cloud_title">Here’s what was restored</string>
     <string name="restore_onboarding_setupcompanion_datasummary_fragment_data_copied_title">Here’s what copied</string>
-    <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_content_view_what_was_copied">View what’s copied</string>
-    <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_content_view_what_was_restored">View what’s restored</string>
+    <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_content_view_what_was_copied">View what’s been copied</string>
+    <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_content_view_what_was_restored">View what’s been restored</string>
     <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_description_finish_copying_data">Any new data you copy will be added to what’s already on this device</string>
     <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_description_finish_restoring_data">Any new data you restore will be added to what’s already on this device</string>
     <string name="restore_onboarding_setupcompanion_datasummary_fragment_partial_data_transfer_items_quantity">{transferred_items} of {total_items} copied</string>
@@ -1344,6 +1295,7 @@ Check you have enough storage and try again."</string>
     <string name="transport_destination_description">Moving data to new device</string>
     <string name="transport_destination_folder_name">Copied from iOS</string>
     <string name="trust_instructions_trademark_disclaimer">iPhone, iPad, iMessage, iCloud, Safari, and iTunes are trademarks of Apple Inc., registered in the U.S. and other countries.</string>
+    <string name="unavailable_app_data_title">Unavailable app data</string>
     <string name="unlock_ios_fragment_description">To continue, unlock your iPhone®. Keep it unlocked during the transfer.</string>
     <string name="unlock_ios_fragment_title">Unlock your iPhone®</string>
     <string name="unmatched_apps_fragment_apps_list_description">Unavailable apps</string>
@@ -1355,6 +1307,7 @@ Check you have enough storage and try again."</string>
     <string name="video_summary_recover_title">To recover your videos</string>
     <string name="view_or_download_in_google_photos">View or download in Google Photos</string>
     <string name="whatsapp_chats_not_exported">• WhatsApp chats not transferred</string>
+    <string name="whatsapp_copy_failed_instructions">To copy chats and media, update WhatsApp on your other device</string>
     <string name="wifi_settings_button">Wi-Fi settings</string>
     <string name="work_profile_setup_description">To set up your work profile, add your work account on the next screen</string>
     <string name="work_profile_setup_title">Get your device ready for work</string>
